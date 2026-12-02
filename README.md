@@ -35,6 +35,15 @@ python -m http.server 8080
 # http://localhost:8080
 ```
 
+## Uso en móvil y tablet
+
+En pantallas de hasta 760 px la barra inferior muestra dos accesos: **Paneles**
+abre un cajón lateral con todas las tarjetas del tablero y **Dashboard** abre el
+menú de vistas y escenas. La escena 3D ocupa la pantalla y el desplazamiento
+vertical (con inercia táctil) recorre los paneles del cajón. Entre 761 y 1160 px
+el tablero se apila en una sola columna desplazable, con todos los paneles
+visibles.
+
 ## Modelo del carné
 
 ```powershell
